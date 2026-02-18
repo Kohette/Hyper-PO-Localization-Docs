@@ -1,0 +1,17 @@
+{
+  "name": "hyperpo-docs-site",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Online docs site for Hyper PO Localization",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "docs:dev": "vitepress dev Assets/HyperMegaPixel/POLocalization --host",
+    "docs:build": "vitepress build Assets/HyperMegaPixel/POLocalization",
+    "docs:preview": "vitepress preview Assets/HyperMegaPixel/POLocalization --host"
+  },
+  "devDependencies": {
+    "vitepress": "^1.6.4"
+  }
+}
